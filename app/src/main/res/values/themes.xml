@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BrainDump" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.BrainDump" parent="Base.Theme.BrainDump" />
+
+<!--    <style name="Theme.BrainDump.Splash" parent="Theme.Material3.DayNight.NoActionBar">-->
+
+<!--        <item name="windowSplashScreenBackground">#007AFF</item>-->
+
+<!--        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_round</item>-->
+
+<!--&lt;!&ndash;        <item name="windowSplashScreenIconBackgroundColor">@android:color/transparent</item>&ndash;&gt;-->
+
+<!--        <item name="postSplashScreenTheme">@style/Theme.BrainDump</item>-->
+<!--    </style>-->
+
+    <style name="Theme.BrainDump.Splash" parent="Theme.SplashScreen">
+        <!-- Splash background color -->
+        <item name="windowSplashScreenBackground">#007AFF</item>
+
+        <!-- Animated round icon -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_round</item>
+
+        <!-- Optional: remove icon background -->
+        <item name="windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+
+        <!-- Theme to switch to after splash -->
+        <item name="postSplashScreenTheme">@style/Theme.BrainDump</item>
+    </style>
+</resources>

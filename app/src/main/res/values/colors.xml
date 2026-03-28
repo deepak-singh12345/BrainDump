@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="all">#8D8D91</color>
+    <color name="favourite">#F7CE45</color>
+    <color name="hidden">#4D94F7</color>
+    <color name="trash">#EB4E3D</color>
+
+
+
+    <color name="all_card">#1A8D8D91</color>
+    <color name="favourite_card">#4DF7CE45</color>
+    <color name="hidden_card">#1A4D94F7</color>
+    <color name="trash_card">#1AEB4E3D</color>
+    <color name="txt">#1C2121</color>
+</resources>
